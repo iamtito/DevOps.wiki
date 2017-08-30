@@ -1,6 +1,6 @@
-Welcome to the DevOps/Docker wiki! - scroll down for express doc checkout :1st_place_medal: <br />
-https://s3-us-west-1.amazonaws.com/iamtito-lifecycle-bucket/meh.png <br/>
-![Boring](https://s3-us-west-1.amazonaws.com/iamtito-lifecycle-bucket/meh.png)
+# **Welcome to the DevOps/Docker wiki! - scroll down for express doc checkout :1st_place_medal: <br />**
+
+![](https://s3-us-west-1.amazonaws.com/iamtito-lifecycle-bucket/meh.png)
 If you are using centOS as root, follow the instructions below, 
 
 `[root@tbola451 ~]# cd /etc/yum.repos.d`<br/>
