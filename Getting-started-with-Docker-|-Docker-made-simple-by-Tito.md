@@ -20,7 +20,7 @@ gpgkey=https://yum.dockerproject.org/gpg
 next, you update <br />
 ```[root@tbola451 yum.repos.d]# yum update```<br />
 Once updated, proceed to installing docker-engine <br/>
-```yum -install -y docker engine```<br/>
+```yum install -y docker-engine```<br/>
 now proceed with systemtl which will create a link to start up docker<br />
 ```
 [root@tbola451 yum.repos.d]# systemctl enable docker
@@ -114,7 +114,7 @@ gpgcheck=1
 gpgkey=https://yum.dockerproject.org/gpg
 *********************************************
 [root@tbola451 yum.repos.d]# yum update
-[root@tbola451 yum.repos.d]#yum -install -y docker engine
+[root@tbola451 yum.repos.d]#yum install -y docker-engine
 [root@tbola451 yum.repos.d]# systemctl enable docker
 [root@tbola451 yum.repos.d]# systemctl start docker
 [root@tbola451 ~]# docker --version
